@@ -5,6 +5,7 @@ import fondo1 from "../assets/images/fondo-1.jpeg";
 import fondo2 from "../assets/images/fondo-2.jpeg";
 import fondo3 from "../assets/images/fondo-3.jpeg";
 import fondo4 from "../assets/images/fondo-4.jpeg";
+import dressCode from "../assets/images/dress-code.webp";
 import "../styles/global.css";
 ---
 <Layout>
@@ -62,7 +63,7 @@ import "../styles/global.css";
     </section>
 
     <!-- SECCIÓN: FIESTA -->
-    <section class="relative isolate max-w-2xl w-full mx-auto h-screen flex flex-col justify-center items-center gap-16 py-16 px-12">
+    <section class="relative isolate max-w-2xl w-full mx-auto h-screen flex flex-col justify-center items-center gap-8 py-16 px-12">
         <div class="absolute inset-0 -z-10">
             <Image
                 src={fondo2} alt="" class="object-cover bg-no-repeat h-full w-full opacity-90"
@@ -72,12 +73,15 @@ import "../styles/global.css";
         <!-- <img src="../../../assets/svg/ball.svg" alt="ball disco" class="size-40"> -->
         <h2 class="font-rouge text-6xl">La fiesta</h2>
 
-        <div class="flex flex-col justify-center items-center gap-6">
+        <div class="flex flex-col justify-center items-center gap-2">
             <h3 class="font-bold">Día y horario</h3>
             <p>12 de septiembre a las 22:00hs</p>
             <h3 class="font-bold">Lugar</h3>
             <p>"Salon Coyote Eventos", M.T. Alvear 600 (Delfin Gallo).</p>
             <h3 class="font-bold">Codigo de vestimenta</h3>
+            <Image
+                src={dressCode} alt="" class="max-w-40 h-full rounded-3xl"
+            />
             <p>Elegante sport</p>
         </div>
 
